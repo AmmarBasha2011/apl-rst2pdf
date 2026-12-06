@@ -1,0 +1,20 @@
+{
+  "name": "rst2pdf",
+  "package": "rst2pdf",
+  "version": "1.0.0",
+  "title": "مكتبة rst2pdf — مكتبة rst2pdf للغة APL للغة APL",
+  "description": "مكتبة rst2pdf للغة APL. كلمات عربية للغة APL تلف حزمة rst2pdf.",
+  "entry": "rst2pdf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rst2pdf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rst2pdf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rst2pdf"
+}
