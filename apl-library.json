@@ -3,7 +3,7 @@
  "package": "rst2pdf",
  "version": "1.0.0",
  "title": "مكتبة rst2pdf للغة APL",
- "description": "مكتبة rst2pdf للغة APL. كلمات عربية للغة APL تلف حزمة rst2pdf.",
+ "description": "تحويل reStructuredText إلى PDF بأسماء عربية: القوالب والتوجيهات.",
  "entry": "rst2pdf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
